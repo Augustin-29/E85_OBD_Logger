@@ -22,10 +22,3 @@ build_exe.bat
 ```
 L'exécutable est produit dans `dist\E85_OBD_Logger.exe`.
 
-## Publication gratuite sur GitHub Releases (0 bande passante sur Render)
-1. Créez un dépôt GitHub **public** dédié, par exemple `Augustin-29/E85_OBD_Logger`.
-2. Créez une **Release** (`v1.0.0`) et joignez `E85_OBD_Logger.exe` (et plus tard `E85_OBD_Logger.apk`).
-3. Sur **Render.com → Environment**, renseignez :
-   - `OBD_APP_REPO_URL` = `https://github.com/Augustin-29/E85_OBD_Logger`
-   - `OBD_APP_WIN_URL` = `https://github.com/Augustin-29/E85_OBD_Logger/releases/latest/download/E85_OBD_Logger.exe`
-   - `OBD_APP_APK_URL` = `https://github.com/Augustin-29/E85_OBD_Logger/releases/latest/download/E85_OBD_Logger.apk`
